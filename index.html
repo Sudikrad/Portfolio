@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Encodage des caractères : permet d'afficher les accents -->
+  <meta charset="UTF-8">
+  <!-- Adapte l'affichage à la taille de l'écran (téléphone, ordinateur) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de Joshua ANJOURE-APOUROU | BTS SIO</title>
+  <!-- Lien vers la feuille de style -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ET MENU ===== -->
+  <header>
+    <p class="logo">Joshua ANJOURE-APOUROU</p>
+    <!-- nav : regroupe les liens du menu. data-onglet indique la section à afficher -->
+    <nav>
+      <button class="lien-menu" data-onglet="accueil">Accueil</button>
+      <button class="lien-menu" data-onglet="cv">CV</button>
+      <button class="lien-menu" data-onglet="parcours">Parcours</button>
+      <button class="lien-menu" data-onglet="experiences">Stages</button>
+      <button class="lien-menu" data-onglet="e5">E5</button>
+      <button class="lien-menu" data-onglet="e6">E6</button>
+      <button class="lien-menu" data-onglet="veille">Veille</button>
+      <button class="lien-menu" data-onglet="contact">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== ONGLET ACCUEIL (affiché au départ grâce à la classe active) ===== -->
+    <section id="accueil" class="onglet active">
+      <h1>Joshua ANJOURE-APOUROU</h1>
+      <p class="sous-titre">Étudiant en BTS SIO, option SISR ou SLAM, NEXA</p>
+      <p>Votre phrase d'accroche : qui vous êtes, ce qui vous intéresse, ce que vous recherchez.</p>
+      <p><strong>Objectif professionnel :</strong> Recherde d'une alternace en Support informatique</p>
+    </section>
+
+    <!-- ===== ONGLET CV ===== -->
+    <section id="cv" class="onglet">
+  <h2>Mon CV</h2>
+  <p>Téléchargez mon CV au format PDF :</p>
+  <!-- Déposez votre fichier cv.pdf dans le dossier "autre" -->
+  <a class="bouton" href="autre/cv_Joshua_Anjoure-Apourou.pdf" target="_blank">Télécharger mon CV</a>
+</section>
+
+    <!-- ===== ONGLET PARCOURS ===== -->
+    <section id="parcours" class="onglet">
+      <h2>Mon parcours académique</h2>
+      <ul>
+        <li><strong>Année en cours :</strong> BTS SIO, option : (pas encore choisie), établissement : Nexa</li>
+        </p><strong>Année :2022 - 2025 :</strong> Baccalauréat Proféssionel Spécialité Système Numérique Option C - Réseaux Informatique et Système, Lycée La Fayette Fontaineroux</p>
+        <li><strong>Certifications :</strong> PIX</li>
+      </ul>
+    </section>
+
+    <!-- ===== ONGLET STAGES ET ALTERNANCE ===== -->
+    <section id="experiences" class="onglet">
+      <h2>Stages</h2>
+      <table>
+        <tr><th>Entreprise</th><th>Elogen (2023 - 2025)</th></tr>
+        <tr><td>Mission </td><td> Onboarding IT, gestion des comptes utilisateurs & inventaire du matériel informatique</td></tr>
+        <tr><td>Outils</td><td>GLPI, Active Directory</td></tr>
+        <tr><td>Compétences mobilisées</td><td> ...</td></tr>
+      </table>
+      <h2>Alternance</h2>
+      <table>
+        <tr><th>Entreprise</th><th>...</th></tr>
+        <tr><td>Mission </td><td>...</td></tr>
+        <tr><td>Outils</td><td>...</td></tr>
+        <tr><td>Compétences mobilisées</td><td>..</td></tr>
+      </table>
+    </section>
+
+    <!-- ===== ONGLET E5 ===== -->
+    <section id="e5" class="onglet">
+      <h2>Épreuve E5 : compétences du Bloc 1</h2>
+      <table>
+        <tr><th>Compétence</th><th>Réalisations (preuves)</th></tr>
+        <tr><td>Gérer le patrimoine informatique</td><td>...</td></tr>
+        <tr><td>Répondre aux incidents et aux demandes d'assistance et d'évolution</td><td>...</td></tr>
+        <tr><td>Développer la présence en ligne de l'organisation</td><td>...</td></tr>
+        <tr><td>Travailler en mode projet</td><td>...</td></tr>
+        <tr><td>Mettre à disposition des utilisateurs un service informatique</td><td>...</td></tr>
+        <tr><td>Organiser son développement professionnel</td><td>Ce portfolio, ma veille technologique</td></tr>
+      </table>
+
+      <!-- Une fiche par réalisation : copiez ce bloc autant de fois que nécessaire -->
+      <article class="carte">
+        <h3>Réalisation 1 : titre</h3>
+        <p><strong>Contexte :</strong> ...</p>
+        <p><strong>Besoin ou objectif :</strong> ...</p>
+        <p><strong>Outils et technologies :</strong> ...</p>
+        <p><strong>Étapes réalisées :</strong> ...</p>
+        <p><strong>Résultat et preuves :</strong> captures, documents ...</p>
+        <p><strong>Compétences mobilisées :</strong> ...</p>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET E6 ===== -->
+    <section id="e6" class="onglet">
+      <h2>Épreuve E6 : mon option</h2>
+      <p>Présentation de l'option SISR (administration des systèmes et des réseaux) ou SLAM (conception et développement d'applications).</p>
+      <article class="carte">
+        <h3>Réalisation professionnelle 1 : titre</h3>
+        <p>Objectif, technologies, état d'avancement ...</p>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET VEILLE : la liste est générée par script.js ===== -->
+    <section id="veille" class="onglet">
+      <h2>Veille technologique</h2>
+      <p><strong>Sujet :</strong> ...</p>
+      <p><strong>Outils :</strong> Google Alerts (mots clés : ...), flux RSS ...</p>
+      <!-- La liste des articles est remplie automatiquement à partir du tableau articlesVeille -->
+      <div id="liste-veille"></div>
+    </section>
+
+    <!-- ===== ONGLET CONTACT ===== -->
+    <section id="contact" class="onglet">
+      <h2>Me contacter</h2>
+      <ul>
+        <li>Mail : <a href="joshua.anjoure@gmail.com">joshua.anjoure@gmail.com</a></li>
+        <li>Mail : <a href="joshua.anjoure@outlook.fr">joshua.anjoure@outlook.fr</a></li>
+        <li>LinkedIn : <a href="https://www.linkedin.com/in/joshua-anjoure-apourou-822a16443/?trk=li_LOL_SPIN_global_careers_jobsgtm_conv_acq_july2022_spinv1" target="_blank">mon profil</a></li>
+        <li>GitHub : <a href="https://github.com/" target="_blank">mon GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Joshua ANJOURE-APOUROU | BTS SIO | Portfolio</p>
+  </footer>
+
+  <!-- Le script est chargé à la fin, quand toute la page existe -->
+  <script src="script.js"></script>
+</body>
+</html>
