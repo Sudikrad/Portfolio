@@ -1,0 +1,126 @@
+/* ===== Variables de couleurs : changez-les pour personnaliser votre site ===== */
+:root {
+  --couleur-principale: #000000;
+  --couleur-accent: #e30bf7;
+  --fond-clair: #ffffff;
+}
+
+/* ===== Réglages généraux ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+
+  /* AJOUT : force la page à occuper au minimum toute la hauteur de l'écran */
+  min-height: 100vh;
+
+  /* AJOUT : organise les éléments de la page verticalement */
+  display: flex;
+  flex-direction: column;
+
+  font-family: Arial, sans-serif;
+  color: #1b1b1f;
+  background: rgb(108, 95, 107);
+  line-height: 1.6;
+}
+
+/* ===== En-tête et menu ===== */
+header {
+  background: var(--couleur-principale);
+  color: rgb(255, 255, 255);
+  padding: 15px 30px;
+  display: flex;               /* place le nom et le menu sur une même ligne */
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo { font-weight: bold; font-size: 1.3em; margin: 0; }
+
+nav { display: flex; flex-wrap: wrap; gap: 5px; }
+
+.lien-menu {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1em;
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.lien-menu:hover,
+.lien-menu.actif { background: var(--couleur-accent); }
+
+/* ===== Contenu ===== */
+main {
+  max-width: 950px;
+
+  /* AJOUT : permet au contenu de prendre toute la largeur disponible
+     sans dépasser la largeur maximale de 950px */
+  width: 100%;
+
+  margin: 0 auto;
+  padding: 30px;
+
+  /* AJOUT : occupe l'espace disponible entre le header et le footer.
+     Cela permet de pousser le footer vers le bas de l'écran. */
+  flex: 1;
+}
+
+/* Les onglets sont cachés par défaut... */
+.onglet { display: none; }
+/* ...sauf celui qui a la classe active (gérée par script.js) */
+.onglet.active { display: block; }
+
+h1, h2 { color: var(--couleur-principale); }
+.sous-titre { color: var(--couleur-accent); font-weight: bold; }
+
+.carte {
+  background: var(--fond-clair);
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin: 15px 0;
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--couleur-accent);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+th { background: var(--couleur-principale); color: white; }
+
+.date-article { color: #7a8494; font-size: 0.9em; }
+
+footer {
+  text-align: center;
+  color: #7a8494;
+  padding: 20px;
+
+  /* AJOUT : pousse le footer vers le bas lorsque le contenu est court */
+  margin-top: auto;
+
+  /* AJOUT : permet au footer de prendre toute la largeur de la page */
+  width: 100%;
+}
+
+/* ===== Affichage sur téléphone (media query) ===== */
+/* Ces règles s'appliquent seulement si l'écran fait moins de 700 pixels de large */
+@media (max-width: 700px) {
+  header { flex-direction: column; }
+  nav { justify-content: center; }
+  main { padding: 15px; }
+}
+
+/* ===== Captures d'écran (preuves) ===== */
+.capture {
+  max-width: 100%;      /* l'image ne dépasse jamais de la page */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: 10px 0;
+}
